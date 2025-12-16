@@ -1,0 +1,196 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* ================= APP ================= */
+.App {
+  padding-bottom: 50px;
+}
+
+/* ================= HEADER ================= */
+.App-header {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 24px 32px;
+  margin-bottom: 40px;
+  border-radius: 0 0 22px 22px;
+}
+
+.App-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.App-header p {
+  font-size: 14px;
+  margin-top: 6px;
+  color: #c7d2fe;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 18px;
+  margin-top: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(99, 102, 241, 0.35);
+}
+
+button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+/* ================= INPUTS ================= */
+input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  outline: none;
+  border-color: #818cf8;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ================= MAIN CARD ================= */
+.main-content {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  margin: 26px auto;
+  padding: 28px;
+  max-width: 860px;
+  border-radius: 22px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+.main-content h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #93c5fd;
+}
+
+/* ================= MESSAGE ================= */
+.message {
+  max-width: 860px;
+  margin: 18px auto;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #22d3ee, #38bdf8);
+  color: #020617;
+  border-radius: 14px;
+  font-weight: 600;
+}
+
+/* ================= STATUS BADGES ================= */
+.status {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status.Pending {
+  background: linear-gradient(135deg, #facc15, #fde047);
+  color: #713f12;
+}
+
+.status.Approved {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  color: #052e16;
+}
+
+.status.Rejected {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  color: #450a0a;
+}
+
+/* ================= ADMIN TABLE ================= */
+table {
+  width: 92%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+
+th {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  padding: 14px;
+  color: white;
+  font-size: 14px;
+}
+
+td {
+  padding: 14px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ================= JSON OUTPUT ================= */
+pre {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 18px;
+  border-radius: 16px;
+  margin-top: 18px;
+  font-size: 13px;
+  overflow-x: auto;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .App-header {
+    padding: 18px;
+  }
+
+  .main-content {
+    margin: 18px;
+    padding: 20px;
+  }
+
+  table {
+    width: 100%;
+  }
+}
